@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD Shahil Haque | Data Analyst Portfolio</title>
+    <style>
+        :root {
+            --primary: #007bff;
+            --dark: #1a1a1a;
+            --light: #f8f9fa;
+            --grey: #6c757d;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+        body { color: var(--dark); line-height: 1.6; }
+        
+        /* Navigation */
+        nav { background: white; padding: 1rem 10%; display: flex; justify-content: space-between; position: sticky; top: 0; box-shadow: 0 2px 10px rgba(0,0,0,0.1); z-index: 1000; }
+        nav a { text-decoration: none; color: var(--dark); font-weight: 600; margin-left: 20px; }
+        nav a:hover { color: var(--primary); }
+
+        /* Hero Section */
+        header { padding: 100px 10%; background: var(--light); text-align: center; }
+        header h1 { font-size: 3rem; margin-bottom: 10px; }
+        header p { font-size: 1.2rem; color: var(--grey); max-width: 700px; margin: 0 auto; }
+        .btn { display: inline-block; background: var(--primary); color: white; padding: 12px 25px; border-radius: 5px; text-decoration: none; margin-top: 20px; }
+
+        /* Sections */
+        section { padding: 80px 10%; }
+        h2 { border-left: 5px solid var(--primary); padding-left: 15px; margin-bottom: 30px; }
+
+        /* Skills */
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; }
+        .skill-card { background: var(--light); padding: 20px; border-radius: 8px; text-align: center; font-weight: bold; }
+
+        /* Projects */
+        .project-card { margin-bottom: 40px; border: 1px solid #eee; padding: 25px; border-radius: 10px; transition: 0.3s; }
+        .project-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .tags { margin: 10px 0; }
+        .tag { background: #e2e3e5; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem; margin-right: 5px; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2rem; }
+            section { padding: 50px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo"><strong>SHAHIL</strong>.DATA</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header>
+    <h1>MD Shahil Haque</h1>
+    <p>Data Analyst | B.Tech in Computer Science [cite: 1, 10]</p>
+    <p style="margin-top:15px; font-size: 1rem;">Turning complex datasets into actionable business insights through SQL, Python, and Power BI. </p>
+    <a href="mailto:haqueshahil163@email.com" class="btn">Get In Touch</a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a motivated Data Analyst with a strong background in Computer Science Engineering from Aditya College of Engineering and Technology[cite: 7, 10]. With experience as a Data Analytics Intern at Smart Bridge, I specialize in cleaning, analyzing, and interpreting complex datasets to support data-driven decision-making[cite: 14, 15, 8].</p>
+</section>
+
+<section id="skills" style="background: white;">
+    <h2>Technical Toolkit</h2>
+    <div class="skills-grid">
+        <div class="skill-card">Python & SQL [cite: 33]</div>
+        <div class="skill-card">Power BI [cite: 34]</div>
+        <div class="skill-card">Excel [cite: 34]</div>
+        <div class="skill-card">Pandas/NumPy [cite: 35]</div>
+        <div class="skill-card">MySQL [cite: 36]</div>
+        <div class="skill-card">ETL Processes [cite: 34]</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Featured Projects</h2>
+    
+    <div class="project-card">
+        <h3>Customer Churn Analysis [cite: 18]</h3>
+        <p>Built an interactive dashboard to analyze customer behavior and identify patterns to improve retention strategies[cite: 21, 22].</p>
+        <div class="tags">
+            <span class="tag">Power BI</span> <span class="tag">DAX</span> <span class="tag">Data Modeling</span> [cite: 20]
+        </div>
+    </div>
+
+    <div class="project-card">
+        <h3>Global Electronics Retailer Insights [cite: 23]</h3>
+        <p>Developed an end-to-end retail analytics dashboard highlighting sales performance, profitability, and customer trends[cite: 26, 27].</p>
+        <div class="tags">
+            <span class="tag">SQL</span> <span class="tag">Power BI</span> <span class="tag">Excel</span> [cite: 25]
+        </div>
+    </div>
+
+    <div class="project-card">
+        <h3>Housing Market Trend Analysis [cite: 28]</h3>
+        <p>Uncovered price trends and key factors affecting property values using location-based pricing and market patterns[cite: 30, 31].</p>
+        <div class="tags">
+            <span class="tag">SQL</span> <span class="tag">Data Visualization</span> <span class="tag">Power Query</span> [cite: 30]
+        </div>
+    </div>
+</section>
+
+<footer style="text-align: center; padding: 40px; background: var(--dark); color: white;">
+    <p>Let's build something insightful.</p>
+    <p style="margin-top: 10px; font-size: 0.9rem;">Pune, Maharashtra [cite: 4] | haqueshahil163@email.com [cite: 3]</p>
+</footer>
+
+</body>
+</html>
